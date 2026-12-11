@@ -21,4 +21,3 @@ def test_duplicate_numbers():
     assert second_largest([10, 20, 20, 30, 40]) == 30
 
     assert second_largest([5, 5, 10, 10, 20]) == 10
-    #python -m pytest Test_code/Test_second_largest.py

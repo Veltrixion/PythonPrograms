@@ -19,4 +19,3 @@ def test_palindrome_with_zero():
 
 def test_zero():
     assert palindrome_number(0) == True
-    #python -m pytest Test_code/Test_palindrome_number.py

@@ -13,4 +13,3 @@ def test_zero():
 
 def test_negative():
     assert fibonacci_series(-5) == "Enter a positive number"
-    #python -m pytest Test_code/Test_fibonacci_series.py

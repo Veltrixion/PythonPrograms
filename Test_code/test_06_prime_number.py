@@ -23,4 +23,3 @@ def test_one():
 
 def test_negative_number():
     assert prime_number(-7) == "The given no. is not Prime"
-    #python -m pytest Test_code/Test_prime_number.py

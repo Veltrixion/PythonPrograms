@@ -39,4 +39,3 @@ def test_case_sensitive():
         "hello": 1,
         "HELLO": 1
     }
-    #python -m pytest Test_code/Test_word_frequency.py

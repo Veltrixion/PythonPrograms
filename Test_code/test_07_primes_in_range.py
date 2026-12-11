@@ -19,4 +19,3 @@ def test_no_prime_numbers():
 
 def test_range_includes_zero():
     assert primes_in_range(0, 10) == [2, 3, 5, 7]
-    #python -m pytest Test_code/Test_primes_in_range.py

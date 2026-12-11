@@ -9,4 +9,4 @@ def pos_neg_zero(n):
 if __name__=="__main__":
     num=int(input("Enter a number:"))
     print(pos_neg_zero(num))
-     #D:/fahed/PythonPrograms/code/pos_neg_zero.py
+     

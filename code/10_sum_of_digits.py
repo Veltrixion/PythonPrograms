@@ -13,5 +13,4 @@ if __name__ == "__main__":
     num = int(input("Enter a number: "))
 
     print("Sum of digits is:", sum_of_digits(num))
-     #D:/fahed/PythonPrograms/code/sum_of_digits.py
     

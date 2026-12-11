@@ -15,4 +15,3 @@ if __name__ == "__main__":
     numbers = input("Enter numbers: ").split()
     numbers = [int(x) for x in numbers]
     print("Second largest number:", second_largest(numbers))
-     #D:/fahed/PythonPrograms/code/second_largest.py

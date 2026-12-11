@@ -29,4 +29,3 @@ def test_string_list():
     assert find_duplicates(
         ["apple", "banana", "apple", "orange", "banana"]
     ) == ["apple", "banana"]
-    #python -m pytest Test_code/Test_find_duplicates.py

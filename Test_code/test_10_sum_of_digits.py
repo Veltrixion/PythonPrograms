@@ -21,4 +21,3 @@ def test_sum_of_digits_repeated_digits():
 
 def test_sum_of_digits_with_zero():
     assert sum_of_digits(10203) == 6
-    #python -m pytest Test_code/Test_sum_of_digits.py

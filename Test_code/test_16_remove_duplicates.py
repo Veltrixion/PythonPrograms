@@ -21,4 +21,3 @@ def test_string_list():
     assert remove_duplicates(["apple", "banana", "apple", "orange"]) == [
         "apple", "banana", "orange"
     ]
-    #python -m pytest Test_code/Test_remove_duplicates.py

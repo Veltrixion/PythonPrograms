@@ -23,4 +23,3 @@ def test_uppercase_string():
 
 def test_string_with_numbers():
     assert palindrome_string("12321") == True
-    #python -m pytest Test_code/Test_palindrome_string.py

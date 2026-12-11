@@ -18,4 +18,3 @@ def test_negative_even():
 
 def test_negative_odd():
     assert even_odd(-7) == "The given no. -7 is odd"
-    #python -m pytest Test_code/Test_even_odd.py

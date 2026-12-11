@@ -11,4 +11,3 @@ def prime_number(n):
 if __name__=="__main__":
     num = int(input("Enter a number:"))
     print(prime_number(num))
-     #D:/fahed/PythonPrograms/code/prime_number.py

@@ -11,4 +11,3 @@ def remove_duplicates(n):
 if __name__ == "__main__":
     numbers = list(map(int, input("Enter numbers: ").split()))
     print(remove_duplicates(numbers))
-     #D:/fahed/PythonPrograms/code/remove_duplicates.py

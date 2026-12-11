@@ -31,4 +31,3 @@ def test_numbers_in_string():
 
 def test_mixed_string():
     assert reverse_string("Hello123") == "321olleH"
-    #python -m pytest Test_code/Test_reverse_string.py

@@ -11,4 +11,3 @@ def test_largest_of_three():
     assert largest(-20, 20, 5) == 20
 
     assert largest(-5, -2, -10) == -2
-    #python -m pytest Test_code/Test_largest_of_three.py

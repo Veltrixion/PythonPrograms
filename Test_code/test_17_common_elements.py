@@ -26,4 +26,3 @@ def test_string_lists():
         ["apple", "banana", "orange"],
         ["banana", "orange", "grape"]
     ) == ["banana", "orange"]
-    #python -m pytest Test_code/Test_common_elements.py

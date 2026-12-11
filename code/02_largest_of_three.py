@@ -11,4 +11,4 @@ if __name__ == "__main__":
     c=int(input("Enter 3rd number:"))
     result= largest(a,b,c)
     print("Largest=", result)
-     #D:/fahed/PythonPrograms/code/largest_of_three.py
+    

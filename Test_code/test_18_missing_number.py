@@ -23,4 +23,3 @@ def test_two_numbers():
 
 def test_unsorted_list():
     assert missing_number([3, 1, 5, 2]) == 4
-    #python -m pytest Test_code/Test_missing_number.py

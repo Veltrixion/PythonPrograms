@@ -15,4 +15,3 @@ if __name__ == "__main__":
     sentence = input("Enter a sentence: ")
 
     print("Word frequency:", word_frequency(sentence))
-     #D:/fahed/PythonPrograms/code/word_frequency.py

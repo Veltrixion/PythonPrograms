@@ -17,4 +17,3 @@ def test_reverse_number_palindrome():
     assert reverse_number(121) == 121
     
     assert reverse_number(123321) == 123321
-    #python -m pytest Test_code/Test_reverse_number.py

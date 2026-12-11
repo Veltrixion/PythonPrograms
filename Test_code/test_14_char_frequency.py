@@ -52,4 +52,3 @@ def test_numbers():
         "1": 2,
         "2": 2
     }
-    #python -m pytest Test_code/Test_char_frequency.py

@@ -10,4 +10,4 @@ if __name__=="__main__":
     num=int(input("Enter a number:"))
     result=factorial(num)
     print("Factorial=", result)
-    #D:/fahed/PythonPrograms/code/factorial.py
+   

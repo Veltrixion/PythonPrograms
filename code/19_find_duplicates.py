@@ -12,4 +12,3 @@ if __name__ == "__main__":
     numbers = list(map(int, input("Enter numbers: ").split()))
 
     print("Duplicate elements:", find_duplicates(numbers))
-     #D:/fahed/PythonPrograms/code/find_duplicates.py

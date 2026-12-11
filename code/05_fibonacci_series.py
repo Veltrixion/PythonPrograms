@@ -12,4 +12,4 @@ def fibonacci_series(n):
 if __name__=="__main__":
     num=int(input("Enter number of terms:"))
     print(fibonacci_series(num))
-     #D:/fahed/PythonPrograms/code/fibonacci_series.py
+     

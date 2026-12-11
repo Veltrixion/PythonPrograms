@@ -19,4 +19,3 @@ def test_positive_one():
 
 def test_negative_one():
     assert pos_neg_zero(-1) == "The given no. is Negative"
-    #python -m pytest Test_code/Test_pos_neg_zero.py

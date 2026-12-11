@@ -20,4 +20,3 @@ if __name__ == "__main__":
         print("Palindrome number")
     else:
         print("Not a palindrome number")
-         #D:/fahed/PythonPrograms/code/palindrome_number.py

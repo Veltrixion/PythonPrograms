@@ -12,4 +12,3 @@ def reverse_number(num):
 if __name__ == "__main__":
     num = int(input("Enter a number: "))
     print("Reverse of the number is:", reverse_number(num))
-     #D:/fahed/PythonPrograms/code/reverse_number.py

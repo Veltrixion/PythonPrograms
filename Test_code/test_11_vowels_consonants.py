@@ -29,4 +29,3 @@ def test_empty_string():
 
 def test_with_numbers():
     assert vowels_consonants("Hello123") == (2, 3)
-    #python -m pytest Test_code/Test_vowels_consonants.py

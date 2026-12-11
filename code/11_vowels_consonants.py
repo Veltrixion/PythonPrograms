@@ -18,4 +18,3 @@ if __name__ == "__main__":
 
     print("Vowels:", vowels)
     print("Consonants:", consonants)
-     #D:/fahed/PythonPrograms/code/vowels_consonants.py

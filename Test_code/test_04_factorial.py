@@ -15,4 +15,3 @@ def test_zero_factorial():
 
 def test_negative_factorial():
     assert factorial(-5) == "Factorial is not defined for negative numbers"
-    #python -m pytest Test_code/Test_factorial.py

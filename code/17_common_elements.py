@@ -13,4 +13,3 @@ if __name__ == "__main__":
     list2 = list(map(int, input("Enter second list: ").split()))
 
     print(common_elements(list1, list2))
-    #D:/fahed/PythonPrograms/code/common_elements.py
